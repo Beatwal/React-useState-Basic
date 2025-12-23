@@ -1,0 +1,26 @@
+.increment{
+  background:rgb(49, 129, 0);
+  color: white;
+  border-radius:100px;
+  border: none;
+  width: auto;
+  padding:10px 13px;
+  margin: 10px;
+
+}
+.decrement{
+ background:rgb(216, 29, 0);
+  color: white;
+  border-radius:100px;
+  border: none;
+  width: auto;
+  padding: 10px 3px;
+}
+h1{
+  background-color: rgb(39, 39, 39);
+  color:#fff;
+  font-weight: 900;
+  size:2rem;
+  width: fit-content;
+  padding: 10px;
+}
